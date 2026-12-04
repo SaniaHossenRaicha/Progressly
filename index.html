@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress | Personal Growth Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Progress</a>
+
+        <span class="header-label">PERSONAL GROWTH TRACKER</span>
+    </header>
+
+    <nav class="navbar">
+        <a href="#daily-tasks" class="nav-link active">
+            Daily Tasks
+            <span id="task-nav-percent">0%</span>
+        </a>
+
+        <a href="#skill-learning" class="nav-link">
+            Skill Learning
+            <span id="skill-nav-percent">0%</span>
+        </a>
+
+        <a href="#challenges" class="nav-link">
+            30-Day Challenges
+            <span id="challenge-nav-percent">0%</span>
+        </a>
+    </nav>
+
+    <main class="container">
+
+        <!-- DAILY TASKS SECTION -->
+        <section id="daily-tasks" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR DAILY OVERVIEW</p>
+                    <h1 id="current-date">Daily Tasks</h1>
+                    <p class="subtitle">Make today count, one task at a time.</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h2 id="total-tasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h2 id="completed-tasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2 id="pending-tasks">0</h2>
+                </div>
+
+            </div>
+
+            <div class="progress-card">
+
+                <div class="progress-info">
+                    <p class="eyebrow">DAILY PROGRESS</p>
+                    <h2 id="daily-progress-count">0 of 0 completed</h2>
+                    <p>Keep moving forward.</p>
+                </div>
+
+                <div id="task-progress-circle" class="progress-circle">
+                    <div class="circle-inner">
+                        <strong id="task-progress-percent">0%</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ADD TASK FORM -->
+            <div class="content-card">
+
+                <div class="card-heading">
+                    <h2>Today's Tasks</h2>
+                    <span id="task-list-count">0 tasks</span>
+                </div>
+
+                <form id="task-form" class="add-form">
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="What needs to be done?"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" class="primary-button">
+                        + Add Task
+                    </button>
+                </form>
+
+                <p id="task-message" class="message" aria-live="polite"></p>
+
+                <div id="task-list" class="item-list">
+                    <p class="state-message">Loading tasks...</p>
+                </div>
+
+            </div>
+
+            <!-- FOCUS TIMER -->
+            <div class="content-card timer-card">
+
+                <div>
+                    <p class="eyebrow">STAY FOCUSED</p>
+                    <h2>Focus Timer</h2>
+                    <p>Take one task at a time.</p>
+                </div>
+
+                <div class="timer-display" id="timer-display">
+                    25:00
+                </div>
+
+                <div class="timer-buttons">
+                    <button id="start-timer" class="primary-button">
+                        Start
+                    </button>
+
+                    <button id="pause-timer" class="secondary-button">
+                        Pause
+                    </button>
+
+                    <button id="reset-timer" class="secondary-button">
+                        Reset
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILL LEARNING SECTION -->
+        <section id="skill-learning" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">INVEST IN YOURSELF</p>
+                    <h1>Skill Learning</h1>
+                    <p class="subtitle">Small steps lead to big skills.</p>
+                </div>
+            </div>
+
+            <div class="progress-card">
+
+                <div class="progress-info">
+                    <p class="eyebrow">LEARNING PROGRESS</p>
+                    <h2 id="skill-progress-count">0 of 0 skills learned</h2>
+                    <p>Keep learning and growing.</p>
+                </div>
+
+                <div id="skill-progress-circle" class="progress-circle">
+                    <div class="circle-inner">
+                        <strong id="skill-progress-percent">0%</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="content-card">
+
+                <div class="card-heading">
+                    <h2>My Learning Goals</h2>
+                    <span id="skill-list-count">0 skills</span>
+                </div>
+
+                <form id="skill-form" class="add-form">
+
+                    <input
+                        type="text"
+                        id="skill-input"
+                        placeholder="Enter a skill to learn..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" class="primary-button">
+                        + Add Skill
+                    </button>
+
+                </form>
+
+                <p id="skill-message" class="message" aria-live="polite"></p>
+
+                <div id="skill-list" class="item-list">
+                    <p class="state-message">Loading skills...</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 30 DAY CHALLENGES SECTION -->
+        <section id="challenges" class="section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PUSH YOUR LIMITS</p>
+                    <h1>30-Day Challenges</h1>
+                    <p class="subtitle">Build consistency through challenges.</p>
+                </div>
+            </div>
+
+            <div class="progress-card">
+
+                <div class="progress-info">
+                    <p class="eyebrow">CHALLENGE PROGRESS</p>
+                    <h2 id="challenge-progress-count">0 of 0 completed</h2>
+                    <p>Consistency creates progress.</p>
+                </div>
+
+                <div id="challenge-progress-circle" class="progress-circle">
+                    <div class="circle-inner">
+                        <strong id="challenge-progress-percent">0%</strong>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="content-card">
+
+                <div class="card-heading">
+                    <h2>My Challenges</h2>
+                    <span id="challenge-list-count">0 challenges</span>
+                </div>
+
+                <form id="challenge-form" class="add-form">
+
+                    <input
+                        type="text"
+                        id="challenge-input"
+                        placeholder="Enter a new challenge..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" class="primary-button">
+                        + Add Challenge
+                    </button>
+
+                </form>
+
+                <p id="challenge-message" class="message" aria-live="polite"></p>
+
+                <div id="challenge-list" class="item-list">
+                    <p class="state-message">Loading challenges...</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Progress — Progress over perfection.</p>
+    </footer>
+
+</body>
+</html>

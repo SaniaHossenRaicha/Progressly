@@ -1,0 +1,564 @@
+
+/* ==============================
+   1. BASIC SETTINGS
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    background: #ffffff;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* ==============================
+   2. HEADER
+============================== */
+
+.header {
+    min-height: 75px;
+    padding: 15px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: #000000;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.header-label,
+.eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+
+/* ==============================
+   3. NAVIGATION
+============================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 18px 15px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: #000000;
+    font-size: 14px;
+    font-weight: 600;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link span {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.nav-link.active {
+    border-bottom-color: #000000;
+}
+
+.nav-link span {
+    color: #168044;
+}
+
+
+/* ==============================
+   4. MAIN CONTAINER
+============================== */
+
+.container {
+    max-width: 1000px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 55px 0;
+    scroll-margin-top: 90px;
+}
+
+.section + .section {
+    border-top: 1px solid #e5e5e5;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h1 {
+    font-size: clamp(26px, 5vw, 36px);
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin: 8px 0;
+}
+
+.subtitle {
+    font-size: 14px;
+}
+
+.eyebrow {
+    font-size: 10px;
+}
+
+
+/* ==============================
+   5. STATISTICS
+============================== */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    padding: 20px;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+}
+
+.stat-card p {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    margin-top: 5px;
+}
+
+
+/* ==============================
+   6. PROGRESS CARD
+============================== */
+
+.progress-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 20px;
+}
+
+.progress-info h2 {
+    font-size: 22px;
+    margin: 5px 0;
+}
+
+.progress-info p {
+    font-size: 13px;
+}
+
+.progress-circle {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #168044 var(--progress, 0%),
+        #e8e8e8 0
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.circle-inner {
+    width: 83px;
+    height: 83px;
+    background: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-inner strong {
+    font-size: 22px;
+}
+
+
+/* ==============================
+   7. CONTENT CARD
+============================== */
+
+.content-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.card-heading h2 {
+    font-size: 20px;
+}
+
+.card-heading span {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ==============================
+   8. ADD FORM
+============================== */
+
+.add-form {
+    display: flex;
+    gap: 10px;
+}
+
+.add-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid #cccccc;
+    border-radius: 7px;
+    outline: none;
+    color: #000000;
+    background: #ffffff;
+    font-size: 14px;
+}
+
+.add-form input:focus {
+    border-color: #000000;
+}
+
+.add-form input::placeholder {
+    color: #555555;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 11px 17px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.primary-button {
+    background: #000000;
+    color: #ffffff;
+    border: 1px solid #000000;
+}
+
+.primary-button:hover {
+    background: #333333;
+}
+
+.secondary-button {
+    background: #ffffff;
+    color: #000000;
+    border: 1px solid #cccccc;
+}
+
+.secondary-button:hover {
+    border-color: #000000;
+}
+
+.message {
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 10px;
+    min-height: 18px;
+}
+
+.message.success {
+    color: #168044;
+}
+
+.message.error {
+    color: #000000;
+}
+
+
+/* ==============================
+   9. TASK / SKILL / CHALLENGE
+============================== */
+
+.item-list {
+    margin-top: 15px;
+}
+
+.item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.item-row:last-child {
+    border-bottom: none;
+}
+
+.item-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.item-title {
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.item-row.completed .item-title {
+    color: #168044;
+    text-decoration: line-through;
+}
+
+.complete-button {
+    width: 23px;
+    height: 23px;
+    border: 1.5px solid #888888;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.complete-button.done {
+    background: #168044;
+    border-color: #168044;
+    color: #ffffff;
+}
+
+.item-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.delete-button {
+    background: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    color: #000000;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.delete-button:hover {
+    border-color: #000000;
+}
+
+.state-message {
+    padding: 20px 5px;
+    text-align: center;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   10. FOCUS TIMER
+============================== */
+
+.timer-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.timer-card h2 {
+    font-size: 21px;
+}
+
+.timer-card p {
+    font-size: 13px;
+}
+
+.timer-display {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-variant-numeric: tabular-nums;
+}
+
+.timer-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+
+/* ==============================
+   11. FOOTER
+============================== */
+
+.footer {
+    padding: 25px 15px;
+    text-align: center;
+    border-top: 1px solid #e5e5e5;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ==============================
+   12. RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .header-label {
+        font-size: 9px;
+    }
+
+    .navbar {
+        gap: 15px;
+        justify-content: space-around;
+        padding: 15px 8px;
+    }
+
+    .nav-link {
+        font-size: 11px;
+        gap: 4px;
+    }
+
+    .nav-link span {
+        font-size: 10px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .section {
+        padding: 35px 0;
+    }
+
+    .stats-grid {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 13px 10px;
+    }
+
+    .stat-card p {
+        font-size: 11px;
+    }
+
+    .stat-card h2 {
+        font-size: 24px;
+    }
+
+    .progress-card {
+        padding: 17px;
+    }
+
+    .progress-info h2 {
+        font-size: 17px;
+    }
+
+    .progress-circle {
+        width: 85px;
+        height: 85px;
+    }
+
+    .circle-inner {
+        width: 67px;
+        height: 67px;
+    }
+
+    .circle-inner strong {
+        font-size: 18px;
+    }
+
+    .content-card {
+        padding: 17px;
+    }
+
+    .add-form {
+        flex-direction: column;
+    }
+
+    .add-form button {
+        width: 100%;
+    }
+
+    .timer-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .timer-buttons {
+        width: 100%;
+    }
+
+    .timer-buttons button {
+        flex: 1;
+        padding: 10px 8px;
+    }
+}
+
