@@ -1,7 +1,7 @@
 
 const API_URL = "https://jsonplaceholder.typicode.com/todos?_limit=10";
 
-// Meaningful initial task titles
+
 const initialTaskTitles = [
     "Drink 8 glasses of water",
     "Read 20 pages of a book",
